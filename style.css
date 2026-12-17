@@ -544,6 +544,8 @@ footer {
     position: relative;
     z-index: 5;
     max-width: 530px;
+    width: 53%;
+    text-align: left;
 }
 
 .welcome-label {
