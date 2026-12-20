@@ -1210,4 +1210,105 @@ footer {
     .mountain { width: 210px; height: 145px; }
 }
 
+/* CLOVER - CUSTOM CARTOON CHARACTER */
 
+.garden-scene .garden-bunny {
+    position: absolute;
+    z-index: 12;
+    left: 22%;
+    bottom: 45px;
+    width: 90px;
+    height: 105px;
+    font-size: initial;
+    filter: drop-shadow(0 5px 3px #526c4844);
+    animation: clover-hop 2.8s ease-in-out infinite;
+}
+
+.bunny-ear {
+    position: absolute;
+    top: 0;
+    width: 23px;
+    height: 53px;
+    background: #fffaf0;
+    border: 3px solid #c9a995;
+    border-radius: 50%;
+}
+
+.bunny-ear-left {
+    left: 19px;
+    transform: rotate(-13deg);
+}
+
+.bunny-ear-right {
+    right: 19px;
+    transform: rotate(13deg);
+}
+
+.bunny-body {
+    position: absolute;
+    width: 62px;
+    height: 52px;
+    left: 14px;
+    bottom: 0;
+    background: #fffaf0;
+    border: 3px solid #c9a995;
+    border-radius: 50% 50% 40% 40%;
+}
+
+.bunny-head {
+    position: absolute;
+    z-index: 2;
+    width: 76px;
+    height: 68px;
+    left: 7px;
+    top: 30px;
+    background: #fffaf0;
+    border: 3px solid #c9a995;
+    border-radius: 48% 48% 46% 46%;
+}
+
+.bunny-eye {
+    position: absolute;
+    top: 25px;
+    width: 7px;
+    height: 9px;
+    background: #66534b;
+    border-radius: 50%;
+}
+
+.bunny-eye-left { left: 20px; }
+.bunny-eye-right { right: 20px; }
+
+.bunny-cheek {
+    position: absolute;
+    top: 39px;
+    width: 12px;
+    height: 7px;
+    background: #f3b3b6;
+    border-radius: 50%;
+}
+
+.bunny-cheek-left { left: 8px; }
+.bunny-cheek-right { right: 8px; }
+
+.bunny-nose {
+    position: absolute;
+    top: 37px;
+    left: 32px;
+    width: 9px;
+    height: 7px;
+    background: #e99ca8;
+    border-radius: 50%;
+}
+
+.bunny-scarf {
+    position: absolute;
+    z-index: 3;
+    bottom: 25px;
+    left: 22px;
+    width: 48px;
+    height: 12px;
+    background: #91bd86;
+    border: 2px solid #6f9b68;
+    border-radius: 10px;
+}
