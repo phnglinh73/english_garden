@@ -1312,3 +1312,141 @@ footer {
     border: 2px solid #6f9b68;
     border-radius: 10px;
 }
+
+/* =================================
+   ENGLISH GARDEN - FLOWER & VEGGIE BEDS
+================================= */
+
+.flower-bed {
+    position: absolute;
+    z-index: 9;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 8px;
+    width: 150px;
+    height: 48px;
+    padding: 5px;
+    background: linear-gradient(180deg, #a96f4d, #80553d);
+    border: 4px solid #d5a477;
+    border-radius: 13px;
+    box-shadow:
+        inset 0 5px 0 #c18a61,
+        0 6px 0 #70503b;
+}
+
+.flower-bed span {
+    font-size: 25px;
+    display: inline-block;
+    animation: garden-flower-sway 2.5s ease-in-out infinite;
+}
+
+.flower-bed span:nth-child(2) {
+    animation-delay: .4s;
+}
+
+.flower-bed span:nth-child(3) {
+    animation-delay: .8s;
+}
+
+.bed-one {
+    left: 5%;
+    bottom: 105px;
+}
+
+.bed-two {
+    right: 5%;
+    bottom: 105px;
+}
+
+@keyframes garden-flower-sway {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-4px) rotate(5deg);
+    }
+}
+
+/* VEGETABLE PATCH */
+
+.vegetable-patch {
+    position: absolute;
+    z-index: 9;
+    left: 39%;
+    bottom: 55px;
+    width: 175px;
+    padding: 10px 8px;
+    background: #9b6847;
+    border: 5px solid #d5a477;
+    border-radius: 15px;
+    box-shadow:
+        inset 0 0 0 3px #b9825b,
+        0 6px 0 #76513a;
+}
+
+.soil-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 36px;
+    border-bottom: 2px dashed #d4a17b;
+}
+
+.soil-row:last-child {
+    border-bottom: none;
+}
+
+.soil-row span {
+    font-size: 25px;
+    display: inline-block;
+    animation: vegetable-grow 2s ease-in-out infinite alternate;
+}
+
+.soil-row span:nth-child(2) {
+    animation-delay: .5s;
+}
+
+.soil-row span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+@keyframes vegetable-grow {
+    from {
+        transform: translateY(2px) scale(.95);
+    }
+    to {
+        transform: translateY(-3px) scale(1.05);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .flower-bed {
+        width: 105px;
+        height: 38px;
+        gap: 2px;
+    }
+
+    .flower-bed span,
+    .soil-row span {
+        font-size: 18px;
+    }
+
+    .bed-one {
+        left: 2%;
+        bottom: 90px;
+    }
+
+    .bed-two {
+        right: 2%;
+        bottom: 90px;
+    }
+
+    .vegetable-patch {
+        left: 37%;
+        width: 125px;
+        bottom: 45px;
+    }
+}
